@@ -1,0 +1,9 @@
+# Keep binary installers out of Git history; use approved Release assets.
+*.apk
+*.aab
+*.onnx
+*.pt
+*.tflite
+*.keystore
+*.jks
+local.properties
