@@ -1,7 +1,7 @@
 # Frequently asked questions
 
 **Can I download the APK now?**  
-Not yet. An official asset slot is reserved, but no public APK has been uploaded.
+Not yet. An official asset slot is reserved, but no public APK has been uploaded. When an approved release becomes available, use the [download center](../downloads/README.md) and follow the [installation and SHA-256 verification guide](INSTALLATION.md).
 
 **What does Motion Arena do?**  
 It uses camera-based body pose estimation and exercise-specific game feedback for practice and friendly competition.
